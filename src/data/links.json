@@ -1,0 +1,50 @@
+{
+  "NAVLINKS": [
+    {
+      "title": "Philosophy",
+      "children": [
+        { "title": "Who We Are", "link": "/who-we-are" },
+        { "title": "Founding Vision", "link": "/founding-vision" },
+        { "title": "Why We Travel", "link": "/why-we-travel" }
+      ]
+    },
+    {
+      "title": "Events",
+      "children": [
+        { "title": "Upcoming Events", "link": "/upcoming-events" },
+        { "title": "Past Events", "link": "/past-events" },
+        { "title": "Annual Conference", "link": "/annual-conference" },
+        { "title": "Virtual Meetups", "link": "/virtual-meetups" }
+      ]
+    },
+    {
+      "title": "Membership",
+      "children": [
+        { "title": "Member Benefits", "link": "/member-benefits" },
+        { "title": "How to Join", "link": "/how-to-join" },
+        { "title": "Member Login", "link": "/member-login" }
+      ]
+    },
+    {
+      "title": "Resources",
+      "children": [
+        { "title": "Travel Guides", "link": "/travel-guides" },
+        { "title": "Pro Articles", "link": "/pro-articles" },
+        { "title": "Member Stories", "link": "/member-stories" },
+        { "title": "Toolkits", "link": "/toolkits" }
+      ]
+    },
+    {
+      "title": "Chapters",
+      "children": [
+        { "title": "Start a Chapter", "link": "/start-a-chapter" },
+        { "title": "Chapter Directory", "link": "/chapter-directory" },
+        { "title": "Local Groups", "link": "/local-groups" }
+      ]
+    },
+    {
+      "title": "Contact",
+      "link": "/contact"
+    }
+  ]
+}
